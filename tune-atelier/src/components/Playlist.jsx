@@ -2,7 +2,7 @@ function Playlist(){
     return(
         <>
         <div id="playlist">
-            <p>this is playlist</p>
+            <p> playlist</p>
         </div>
         </>
     )
