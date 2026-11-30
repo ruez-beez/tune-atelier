@@ -16,13 +16,14 @@ const [area, areaContent] = useState(libraryPage);
     return(
         <>
         <main>
-            {/* <Nav/> */}
+            
             <nav>
             <ul>
                 <li onClick={() => areaContent(libraryPage)}><a>Library</a></li>
                  <li onClick={() => areaContent(playlistPage)}><a>Playlist</a></li>
                  <li onClick={() => areaContent(settingsPage)}><a>Settings</a></li>
              </ul>
+             <h1 id="logo"> Tune Atelier</h1>
             </nav>
 
         
